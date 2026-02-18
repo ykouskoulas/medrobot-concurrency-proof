@@ -1,4 +1,4 @@
-# Guaranteed corruption-free data sharing between concurrent threads without blocking or locks in a surgical robot library 
+# Corruption-free data sharing between concurrent threads in a surgical robot library
 
 ## What is this?
 
